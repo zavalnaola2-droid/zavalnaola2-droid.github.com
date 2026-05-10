@@ -1,0 +1,18 @@
+.sales {
+    display: grid;
+    height: max-content;
+    grid-template-columns: 40vw 40vw ;
+    width: 100vw;
+    row-gap: 10vh;
+    column-gap: 5vw;
+}
+.produks {
+    background-color: rgba(128, 128, 128, 0.153);
+    width: 40vw;
+    border-radius: 20px;
+    padding: 2px;
+    
+}
+.produks img {
+    width: 100%;
+}
